@@ -1,0 +1,8 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.vscode/
+mini_haberlesme/
+my_robot_controller/
