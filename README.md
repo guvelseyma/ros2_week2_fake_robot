@@ -199,6 +199,7 @@ The `screenshots/` directory contains terminal outputs demonstrating:
 - Custom service interface definition
 - Invalid speed limit response
 - Monitor low battery warning
+- Battery reset service response
 
 
 ## Deadlock
