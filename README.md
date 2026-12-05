@@ -200,6 +200,11 @@ The `screenshots/` directory contains terminal outputs demonstrating:
 - Invalid speed limit response
 - Monitor low battery warning
 
+
+## Deadlock
+
+A deadlock can occur when one service waits for another service's response and both services cannot continue working.
+
 ## Author
 
 Şeyma Güvel
